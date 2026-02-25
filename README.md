@@ -1,6 +1,6 @@
 # safeco
 
-A new Flutter project.
+aplicacion para crear reportes de recipientes criogenicos o calderas 
 
 ## Getting Started
 
